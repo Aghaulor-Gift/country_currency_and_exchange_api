@@ -1,0 +1,11 @@
+=== Country Summary ===
+
+Total Countries: 250
+Last Refresh: 2025-10-26T16:53:53.685Z
+
+Top 5 Countries by Estimated GDP:
+1. United States of America — GDP: 583219155272.57
+2. China — GDP: 291341434134.70
+3. Germany — GDP: 144456853705.74
+4. United Kingdom of Great Britain and Northern Ireland — GDP: 119329022509.02
+5. Italy — GDP: 109058191634.93
